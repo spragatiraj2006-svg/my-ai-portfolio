@@ -1,4 +1,4 @@
 # my-ai-portfolio
-NAME : HASAN
+NAME : PRAGATI
 DEPT: 
 BRANCH: 
