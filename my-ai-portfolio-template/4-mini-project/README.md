@@ -44,3 +44,5 @@ No tests or app run have been performed in this delivery, as requested. The ten-
 - AI output is a draft for human review, not an automated email send.
 - Verify generated content and placeholders before use. The app does not infer a cause for attendance or feedback patterns.
 - Keep the Groq API key in local `.env` or Streamlit Community Cloud Secrets, not in source control.
+
+## Project Link = https://my-ai-portfolio-dfuhbbfimxdjdudbmparnw.streamlit.app/
