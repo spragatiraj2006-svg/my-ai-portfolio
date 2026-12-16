@@ -1,0 +1,151 @@
+reg_id,event_name,department,year_of_study,registered_on,attended,feedback_score
+REG0001,Data Analytics Workshop,Information Technology,1,2026-05-06,Yes,3
+REG0002,Communication Skills Session,Mechanical,1,2026-02-14,Yes,
+REG0003,Python Programming Workshop,Civil,2,2026-11-05,Yes,5
+REG0004,Cloud Computing Seminar,Civil,3,2026-04-23,Yes,4
+REG0005,Web Development Bootcamp,Electrical,4,2026-01-04,No,
+REG0006,AI and Machine Learning Seminar,Mechanical,1,2026-02-22,Yes,3
+REG0007,Cloud Computing Seminar,Civil,1,2026-01-23,Yes,3
+REG0008,AI and Machine Learning Seminar,Civil,3,2026-07-13,No,
+REG0009,Entrepreneurship Talk,Civil,2,2026-11-13,No,
+REG0010,AI and Machine Learning Seminar,Business Administration,2,2026-05-29,Yes,2
+REG0011,Cybersecurity Awareness Session,Mechanical,3,2026-07-14,No,
+REG0012,AI and Machine Learning Seminar,Civil,2,2026-11-28,Yes,3
+REG0013,Cybersecurity Awareness Session,Electrical,2,2026-07-14,Yes,4
+REG0014,Data Analytics Workshop,Business Administration,1,2026-01-29,Yes,
+REG0015,Cybersecurity Awareness Session,Computer Science,2,2026-07-25,No,
+REG0016,Entrepreneurship Talk,Information Technology,4,2026-10-18,No,
+REG0017,Web Development Bootcamp,Electronics,2,2026-08-23,Yes,
+REG0018,UI/UX Design Workshop,Civil,4,2026-10-27,Yes,3
+REG0019,Resume Building Workshop,Mechanical,1,2026-03-12,Yes,
+REG0020,Web Development Bootcamp,Business Administration,4,2026-03-20,Yes,
+REG0021,Resume Building Workshop,Electronics,1,2026-08-28,Yes,5
+REG0022,Entrepreneurship Talk,Computer Science,3,2026-05-17,Yes,5
+REG0023,Web Development Bootcamp,Civil,1,2026-09-14,Yes,3
+REG0024,Resume Building Workshop,Civil,2,2026-06-02,No,
+REG0025,Python Programming Workshop,Civil,3,2026-09-29,Yes,5
+REG0026,Data Analytics Workshop,Computer Science,2,2026-06-07,Yes,3
+REG0027,AI and Machine Learning Seminar,Electrical,4,2026-02-10,No,
+REG0028,Web Development Bootcamp,Information Technology,4,2026-09-30,No,
+REG0029,Cybersecurity Awareness Session,Civil,4,2026-03-26,No,
+REG0030,Data Analytics Workshop,Electrical,3,2026-10-04,No,
+REG0031,Resume Building Workshop,Mechanical,1,2026-08-13,Yes,3
+REG0032,Resume Building Workshop,Information Technology,2,2026-10-29,Yes,1
+REG0033,AI and Machine Learning Seminar,Computer Science,3,2026-04-28,Yes,1
+REG0034,Resume Building Workshop,Information Technology,4,2026-04-20,Yes,4
+REG0035,AI and Machine Learning Seminar,Computer Science,4,2026-04-08,Yes,4
+REG0036,AI and Machine Learning Seminar,Computer Science,4,2026-12-11,Yes,1
+REG0037,Data Analytics Workshop,Information Technology,4,2026-05-08,Yes,1
+REG0038,AI and Machine Learning Seminar,Mechanical,1,2026-05-08,Yes,4
+REG0039,AI and Machine Learning Seminar,Business Administration,2,2026-01-08,Yes,
+REG0040,Python Programming Workshop,Information Technology,4,2026-07-25,Yes,2
+REG0041,UI/UX Design Workshop,Electrical,4,2026-05-27,Yes,4
+REG0042,Resume Building Workshop,Computer Science,3,2026-10-24,Yes,1
+REG0043,Web Development Bootcamp,Computer Science,1,2026-09-29,Yes,5
+REG0044,Communication Skills Session,Computer Science,2,2026-02-05,No,
+REG0045,Data Analytics Workshop,Civil,1,2026-10-19,Yes,
+REG0046,Resume Building Workshop,Electronics,3,2026-10-17,Yes,5
+REG0047,UI/UX Design Workshop,Information Technology,3,2026-05-16,Yes,2
+REG0048,Python Programming Workshop,Mechanical,1,2026-02-07,Yes,
+REG0049,Entrepreneurship Talk,Computer Science,2,2026-03-09,Yes,3
+REG0050,Communication Skills Session,Business Administration,1,2026-06-04,Yes,5
+REG0051,Cybersecurity Awareness Session,Computer Science,1,2026-03-10,Yes,1
+REG0052,Data Analytics Workshop,Electrical,3,2026-11-06,Yes,3
+REG0053,Cloud Computing Seminar,Electronics,1,2026-09-16,Yes,3
+REG0054,Python Programming Workshop,Electronics,2,2026-01-23,Yes,3
+REG0055,UI/UX Design Workshop,Civil,1,2026-10-10,Yes,4
+REG0056,Resume Building Workshop,Computer Science,3,2026-03-18,Yes,
+REG0057,Cybersecurity Awareness Session,Electronics,1,2026-01-22,Yes,2
+REG0058,Data Analytics Workshop,Electrical,1,2026-04-18,No,
+REG0059,Web Development Bootcamp,Information Technology,2,2026-11-14,Yes,4
+REG0060,UI/UX Design Workshop,Computer Science,2,2026-04-01,No,
+REG0061,Data Analytics Workshop,Electronics,2,2026-12-09,Yes,4
+REG0062,UI/UX Design Workshop,Business Administration,1,2026-02-25,No,
+REG0063,Data Analytics Workshop,Business Administration,4,2026-04-24,No,
+REG0064,Data Analytics Workshop,Computer Science,2,2026-04-27,Yes,
+REG0065,Entrepreneurship Talk,Electrical,4,2026-05-23,Yes,1
+REG0066,Python Programming Workshop,Computer Science,3,2026-06-19,Yes,
+REG0067,Python Programming Workshop,Computer Science,4,2026-05-16,Yes,
+REG0068,Resume Building Workshop,Computer Science,4,2026-11-07,Yes,4
+REG0069,Cybersecurity Awareness Session,Computer Science,4,2026-04-08,No,
+REG0070,Data Analytics Workshop,Electronics,4,2026-10-03,Yes,
+REG0071,Entrepreneurship Talk,Electrical,1,2026-11-16,Yes,3
+REG0072,UI/UX Design Workshop,Electronics,4,2026-12-08,Yes,3
+REG0073,UI/UX Design Workshop,Electrical,2,2026-08-04,Yes,2
+REG0074,Cybersecurity Awareness Session,Electronics,2,2026-01-01,Yes,5
+REG0075,Cloud Computing Seminar,Mechanical,2,2026-08-27,Yes,3
+REG0076,AI and Machine Learning Seminar,Electronics,3,2026-12-04,Yes,2
+REG0077,Cybersecurity Awareness Session,Information Technology,2,2026-05-01,Yes,
+REG0078,AI and Machine Learning Seminar,Mechanical,4,2026-11-09,Yes,4
+REG0079,Data Analytics Workshop,Electrical,4,2026-10-22,No,
+REG0080,UI/UX Design Workshop,Information Technology,2,2026-02-24,Yes,1
+REG0081,Cloud Computing Seminar,Computer Science,2,2026-09-23,No,
+REG0082,Cloud Computing Seminar,Information Technology,4,2026-03-04,No,
+REG0083,Entrepreneurship Talk,Business Administration,4,2026-11-01,Yes,
+REG0084,Resume Building Workshop,Mechanical,2,2026-08-07,Yes,5
+REG0085,Cybersecurity Awareness Session,Business Administration,4,2026-05-07,Yes,3
+REG0086,Data Analytics Workshop,Electronics,3,2026-05-27,Yes,1
+REG0087,Data Analytics Workshop,Mechanical,2,2026-03-19,Yes,2
+REG0088,Resume Building Workshop,Mechanical,4,2026-06-19,Yes,4
+REG0089,Communication Skills Session,Electrical,1,2026-07-19,Yes,
+REG0090,UI/UX Design Workshop,Mechanical,1,2026-10-22,No,
+REG0091,UI/UX Design Workshop,Business Administration,4,2026-06-02,No,
+REG0092,Cloud Computing Seminar,Information Technology,3,2026-04-23,Yes,5
+REG0093,UI/UX Design Workshop,Electrical,2,2026-12-09,Yes,3
+REG0094,Communication Skills Session,Civil,1,2026-03-07,No,
+REG0095,Communication Skills Session,Electrical,1,2026-10-31,No,
+REG0096,Python Programming Workshop,Electronics,4,2026-04-04,Yes,4
+REG0097,Cybersecurity Awareness Session,Business Administration,4,2026-07-14,Yes,3
+REG0098,Python Programming Workshop,Electronics,2,2026-10-04,Yes,1
+REG0099,Data Analytics Workshop,Information Technology,1,2026-01-16,Yes,1
+REG0100,AI and Machine Learning Seminar,Civil,2,2026-12-09,Yes,4
+REG0101,Communication Skills Session,Civil,1,2026-03-27,Yes,3
+REG0102,Communication Skills Session,Computer Science,3,2026-02-25,Yes,3
+REG0103,UI/UX Design Workshop,Electrical,2,2026-07-12,Yes,
+REG0104,Cybersecurity Awareness Session,Business Administration,1,2026-02-22,Yes,2
+REG0105,Python Programming Workshop,Electronics,4,2026-10-17,No,
+REG0106,UI/UX Design Workshop,Business Administration,4,2026-01-07,Yes,3
+REG0107,Cloud Computing Seminar,Electrical,2,2026-11-22,Yes,
+REG0108,Resume Building Workshop,Business Administration,4,2026-11-12,Yes,3
+REG0109,Cybersecurity Awareness Session,Electronics,2,2026-10-31,Yes,
+REG0110,Cybersecurity Awareness Session,Mechanical,2,2026-02-14,No,
+REG0111,Python Programming Workshop,Mechanical,3,2026-06-22,Yes,4
+REG0112,Cybersecurity Awareness Session,Civil,3,2026-06-24,Yes,3
+REG0113,Data Analytics Workshop,Electrical,4,2026-02-13,Yes,2
+REG0114,Cloud Computing Seminar,Mechanical,1,2026-11-27,Yes,4
+REG0115,Communication Skills Session,Electronics,4,2026-06-06,Yes,2
+REG0116,Entrepreneurship Talk,Electrical,4,2026-06-19,Yes,5
+REG0117,Entrepreneurship Talk,Computer Science,2,2026-04-09,Yes,1
+REG0118,Resume Building Workshop,Civil,3,2026-10-29,Yes,3
+REG0119,Cybersecurity Awareness Session,Information Technology,3,2026-04-10,No,
+REG0120,Cybersecurity Awareness Session,Computer Science,1,2026-03-06,Yes,5
+REG0121,Cloud Computing Seminar,Computer Science,1,2026-11-23,Yes,2
+REG0122,Web Development Bootcamp,Computer Science,3,2026-06-24,Yes,4
+REG0123,AI and Machine Learning Seminar,Business Administration,1,2026-09-02,No,
+REG0124,Web Development Bootcamp,Business Administration,3,2026-03-19,Yes,1
+REG0125,Communication Skills Session,Civil,2,2026-08-02,Yes,5
+REG0126,Communication Skills Session,Mechanical,3,2026-06-02,Yes,4
+REG0127,Data Analytics Workshop,Electronics,1,2026-04-17,Yes,1
+REG0128,Python Programming Workshop,Mechanical,4,2026-03-22,Yes,1
+REG0129,Cybersecurity Awareness Session,Electrical,3,2026-04-29,Yes,1
+REG0130,Communication Skills Session,Electrical,2,2026-05-16,Yes,2
+REG0131,Web Development Bootcamp,Computer Science,1,2026-05-17,Yes,2
+REG0132,Cloud Computing Seminar,Computer Science,4,2026-05-28,Yes,5
+REG0133,Resume Building Workshop,Mechanical,4,2026-09-14,Yes,3
+REG0134,Communication Skills Session,Electronics,1,2026-06-15,Yes,4
+REG0135,Communication Skills Session,Computer Science,3,2026-10-22,Yes,
+REG0136,Resume Building Workshop,Electrical,4,2026-08-29,Yes,2
+REG0137,Communication Skills Session,Mechanical,4,2026-04-03,No,
+REG0138,Entrepreneurship Talk,Mechanical,3,2026-08-29,No,
+REG0139,UI/UX Design Workshop,Electrical,4,2026-06-18,Yes,2
+REG0140,Python Programming Workshop,Mechanical,1,2026-10-09,Yes,
+REG0141,Python Programming Workshop,Electrical,4,2026-09-21,Yes,4
+REG0142,Cloud Computing Seminar,Electrical,4,2026-11-15,Yes,3
+REG0143,Cybersecurity Awareness Session,Mechanical,4,2026-03-09,Yes,5
+REG0144,Data Analytics Workshop,Electrical,2,2026-11-08,Yes,
+REG0145,Data Analytics Workshop,Business Administration,1,2026-02-17,Yes,4
+REG0146,Cybersecurity Awareness Session,Civil,3,2026-09-13,Yes,2
+REG0147,Cloud Computing Seminar,Civil,2,2026-05-05,Yes,4
+REG0148,Web Development Bootcamp,Business Administration,1,2026-09-18,Yes,
+REG0149,Resume Building Workshop,Electronics,1,2026-06-24,Yes,4
+REG0150,Cloud Computing Seminar,Business Administration,2,2026-10-24,Yes,5
